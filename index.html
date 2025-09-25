@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Panadería SOL</title>
+  <link rel="stylesheet" href="css/style.css">
+   <script src="js/script.js" defer></script>
+</head>
+
+<body>
+  <header>
+      <img src="https://www.onlygfx.com/wp-content/uploads/2018/09/4-clipart-sun-1.png" alt="Logo Panadería SOL" class="logo" />
+    </div>
+    </div>
+    <div>
+      <h1>Panadería <strong>SOL</strong></h1>
+      <div>Demostracion del DOM con JS</div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav>
+      <button class="primerboton" id="mostrarProductos">Mostrar productos</button>
+      <button class="primerboton" id="ocultarProductos">Ocultar productos</button>
+      <button class="segundoboton" id="recargar">Recargar página</button>
+      <button class="primerboton" id="agregarPan">Agregar pan</button>
+      <button class="segundoboton" id="eliminarUltimo">Eliminar último</button>
+    </nav>
+
+    <section>
+      <h2>Productos</h2>
+      <div class="productos" id="listaProductos">
+        <article class="pan" data-id="1">
+          <img src="https://i.ytimg.com/vi/R3L-HMuOpsM/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLB42cxaTmVvkmd0W003tnB8JQIvtw" alt="Pan pirujo" />
+          <h3>Pan pirujo</h3>
+          <p>Pan crujiente tradicional.</p>
+        </article>
+        <article class="pan" data-id="2">
+          <img src="https://elpandelaabuelita.com/intranet/sistema/images/fotos_pagina/23.jpg" alt="Pan Galleta" />
+          <h3>Pan Galleta</h3>
+          <p>Pan suave.</p>
+        </article>
+        <article class="pan" data-id="3">
+          <img src="https://scontent.fgua13-1.fna.fbcdn.net/v/t1.6435-9/123813056_1785269198288203_6096554439399378564_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=103&ccb=1-7&_nc_sid=3a1ebe&_nc_ohc=7BkAwUy_Yx8Q7kNvwGAr65B&_nc_oc=AdnjQkGy8X7_QLjD_5Qt1u3UImZdhOUzAc1xAdJMr8ILXk0V3-vC-y0849MBcVLyF_sr7jc7d7D1ELcomucSykYS&_nc_zt=23&_nc_ht=scontent.fgua13-1.fna&_nc_gid=4f8q05QGClgnuuODs66nfA&oh=00_AfbQhXnDyYPPW-TxKlW0oUbB6dckTpoH9D-OoYXiVC_i_g&oe=68FBB6D2" alt="Pan dulce" />
+          <h3>Pan dulce</h3>
+          <p>Perfecto para el café.</p>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Manipulación y selección</h2>
+      <div class="controls">
+        <input id="textoNuevo" type="text" placeholder="Texto nuevo para el primer producto" />
+        <button class="primerboton" id="agregarTexto">Agregar texto</button>
+        <button class="segundoboton" id="quitarTexto">Quitar texto</button>
+
+        <input id="idTarget" type="text" placeholder="ID del producto a estilizar (ej: 2)" />
+        <button class="primerboton" id="aplicarEstilo">Aplicar estilo</button>
+        <button class="segundoboton" id="removerEstilo">Remover estilo</button>
+
+        <button class="primerboton" id="seleccionarTodos">Seleccionar todos</button>
+        <button class="segundoboton" id="seleccionarPorTag">Seleccionar por tag &lt;article&gt;</button>
+      </div>
+
+      <div>
+        <label>Validar edad para comprar pan dulce:</label>
+        <input id="edad" type="text" placeholder="Edad" />
+        <button class="primerboton" id="validarEdad">Validar</button>
+        <span id="resultadoValidacion"></span>
+      </div>
+
+      <div>
+        <button class="segundoboton" id="provocarError">Provocar error (try/catch)</button>
+        <span id="errorMsg" class="error"></span>
+      </div>
+    </section>
+
+    <footer>
+      <p>&copy; 2024 Panadería SOL</p>
+      
+    </footer>
+  </main>
+</body>
+</html>

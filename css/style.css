@@ -1,0 +1,100 @@
+body {
+  font-family: 'Comic Sans MS', 'Comic Sans';
+  margin: 0;
+  padding: 0;
+  background: #fff9e6;
+}
+
+header {
+  background: #fdcb32;
+  color: #333;
+  padding: 15px;
+  display: flex;
+}
+
+.logo {
+  font-size: 7.5em;
+  font-weight: bold;
+  border: 8px solid #ffe28a;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #fffae5 40%, #ffc800 100%);
+  width: 1em;
+  height: 1em;
+  margin-right: 6px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container { 
+  padding: 12px; 
+}
+
+.none {
+  display: none;
+}
+
+
+.productos {
+  display: flex;
+  justify-content: center;  /* centra todos los productos */
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 20px;
+}
+.controls {
+  text-align: left;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+.pan {
+  width: 270px;
+  height: 400px; 
+  text-align: center;
+  padding: 15px;
+  border: 4px solid #fdcb32;
+  border-radius: 20px;
+  background: #ffffff;
+  box-shadow: 8px 11px 9px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  transition: transform 0.2s ease-in-out;
+}
+
+.pan:hover {
+  transform: scale(1.05);
+}
+
+
+.producto-img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin: 0 auto 10px auto; /* centrada */
+}
+
+
+button { 
+  margin: 4px; 
+  padding: 6px 12px; 
+  border-radius: 6px; 
+  border: none; 
+  cursor: pointer; 
+}
+
+button.primerboton { background: #ffcc33; }
+button.segundoboton { background: #f3de97de; }
+
+.error { 
+  color: red; 
+}
+
+.estilizado { 
+  border: 7px solid rgb(255, 60, 0) !important; 
+  background: #ffeeee; 
+}
+
+
